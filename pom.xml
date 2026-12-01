@@ -28,6 +28,9 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
+		<!-- Spring Boot 3.5.4 brings 1.21.3, which Docker 29 refuses (API 1.32 too old).
+		     Remove this line once Spring Boot is 3.5.9 or later. -->
+		<testcontainers.version>1.21.4</testcontainers.version>
 	</properties>
 	<dependencies>
 		<dependency>
